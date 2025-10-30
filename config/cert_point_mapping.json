@@ -1,0 +1,76 @@
+{
+  "point_rules": {
+    "professional": {
+      "points": 10,
+      "keywords": [
+        "professional",
+        "expert",
+        "specialty",
+        "architect professional",
+        "devops professional",
+        "security professional",
+        "data engineer professional",
+        "machine learning professional",
+        "advanced networking",
+        "sap professional"
+      ]
+    },
+    "associate": {
+      "points": 5,
+      "keywords": [
+        "associate",
+        "hashicorp",
+        "terraform",
+        "vault",
+        "consul",
+        "nomad",
+        "boundary",
+        "waypoint",
+        "packer"
+      ]
+    },
+    "default": {
+      "points": 2.5,
+      "description": "All other certifications"
+    }
+  },
+  "cert_mappings": {
+    "aws": {
+      "solution architect professional": 10,
+      "devops engineer professional": 10,
+      "security specialty": 10,
+      "machine learning specialty": 10,
+      "data analytics specialty": 10,
+      "database specialty": 10,
+      "advanced networking specialty": 10,
+      "sap on aws specialty": 10,
+      "solutions architect associate": 5,
+      "developer associate": 5,
+      "sysops administrator associate": 5,
+      "cloud practitioner": 2.5,
+      "ai practitioner": 2.5
+    },
+    "hashicorp": {
+      "terraform associate": 5,
+      "vault associate": 5,
+      "consul associate": 5,
+      "terraform professional": 10
+    },
+    "microsoft": {
+      "azure solutions architect expert": 10,
+      "azure devops engineer expert": 10,
+      "azure security engineer associate": 5,
+      "azure administrator associate": 5,
+      "azure developer associate": 5,
+      "azure fundamentals": 2.5,
+      "azure ai fundamentals": 2.5
+    },
+    "google": {
+      "professional cloud architect": 10,
+      "professional data engineer": 10,
+      "professional cloud security engineer": 10,
+      "associate cloud engineer": 5,
+      "cloud digital leader": 2.5
+    }
+  }
+}
